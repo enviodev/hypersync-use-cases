@@ -29,3 +29,4 @@ Scripts for chain-wide activity. Count transactions, active addresses, fees, Saf
 | [solana-durable-nonces](../solana/solana-durable-nonces) | Count Solana transactions that use durable nonces |
 
 To run one, grab a free API token at [envio.dev/app/api-tokens](https://envio.dev/app/api-tokens), export it as `ENVIO_API_TOKEN` and follow that example's README. The [main README](../README.md) has every topic.
+| [elysium-daily-wallets](elysium-daily-wallets) | Elysium | Count the wallets that send a transaction on Elysium each day |

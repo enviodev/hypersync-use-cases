@@ -47,6 +47,7 @@ Every folder has its own README with what we found, what the script pulls, how t
 | [tokenized-stocks-ethereum](tokenized-stocks/tokenized-stocks-ethereum) | Ethereum | Track every Ondo Global Markets and xStocks token transfer on Ethereum |
 | [tokenized-circle-stock](tokenized-stocks/tokenized-circle-stock) | EVM chains | Find tokenized Circle (CRCL) stock on every chain, by issuer |
 | [ondo-stocks-by-chain](tokenized-stocks/ondo-stocks-by-chain) | Ethereum, BNB Chain, HyperEVM, Robinhood Chain | Pull every Ondo stock and ETF token transfer, by chain |
+| [ondo-stock-mints](tokenized-stocks/ondo-stock-mints) | Ethereum, BNB Chain, HyperEVM, Robinhood Chain | Pull every Ondo stock token mint and burn by New York day and hour |
 | [coinbase-stocks-base-market-hours](tokenized-stocks/coinbase-stocks-base-market-hours) | Base | Find who moves Coinbase stock tokens on Base while Wall Street is closed |
 | [ondo-stocks-robinhood](tokenized-stocks/ondo-stocks-robinhood) | Robinhood Chain | Pull every Uniswap v4 swap in Ondo tokenized stock pools |
 | [uniswap-stock-tokens-after-hours](tokenized-stocks/uniswap-stock-tokens-after-hours) | Robinhood Chain | Split stock token swaps on Uniswap by US market hours |
@@ -120,6 +121,7 @@ Every folder has its own README with what we found, what the script pulls, how t
 | [safenet-staking](chain-activity/safenet-staking) | Ethereum | Track SAFE staked in Safenet and active stakers week by week |
 | [circles-trust-gnosis](chain-activity/circles-trust-gnosis) | Gnosis | Count Circles v2 humans and trust links on Gnosis Chain |
 | [uni-new-holders](chain-activity/uni-new-holders) | Ethereum | Count new UNI holders per day since 2020 |
+| [elysium-daily-wallets](chain-activity/elysium-daily-wallets) | Elysium | Count the wallets that send a transaction on Elysium each day |
 
 ### Solana
 
