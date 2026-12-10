@@ -98,6 +98,7 @@ Every folder has its own README with what we found, what the script pulls, how t
 | [aero-pools-arbitrum](dexs-and-trading/aero-pools-arbitrum) | Arbitrum | Rank every Aero pool on Arbitrum by volume and liquidity |
 | [aero-robinhood-ethereum](aero-robinhood-ethereum) | Robinhood Chain, Ethereum | Track Aero DEX volume day by day on two chains |
 | [yieldbasis-weth-propamm](dexs-and-trading/yieldbasis-weth-propamm) | Ethereum | Compare Yield Basis pool volume and fees before and after oracle pricing |
+| [metric-price-age-base](dexs-and-trading/metric-price-age-base) | Base | Measure how old the market maker's price was at every Metric swap |
 | [metric-first-month-ethereum](metric-first-month-ethereum) | Ethereum | Pull every swap on Metric's pools, per day |
 | [ostium-markets-arbitrum](dexs-and-trading/ostium-markets-arbitrum) | Arbitrum | Pull every Ostium position and group it by market |
 | [polymarket-election-day](dexs-and-trading/polymarket-election-day) | Polygon | Get Polymarket trading volume by hour on US election day |

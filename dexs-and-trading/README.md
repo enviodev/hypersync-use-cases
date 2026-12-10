@@ -15,6 +15,7 @@ Scripts for DEXs, perps and prediction markets. Pull every swap, pool and positi
 | [1inch-aqua-strategies](1inch-aqua-strategies) | 15 EVM chains | Pull every strategy created on 1inch Aqua |
 | [aero-robinhood-ethereum](../aero-robinhood-ethereum) | Robinhood Chain, Ethereum | Track Aero DEX volume day by day on two chains |
 | [yieldbasis-weth-propamm](yieldbasis-weth-propamm) | Ethereum | Compare Yield Basis pool volume and fees before and after oracle pricing |
+| [metric-price-age-base](metric-price-age-base) | Base | Measure how old the market maker's price was at every Metric swap |
 | [metric-first-month-ethereum](../metric-first-month-ethereum) | Ethereum | Pull every swap on Metric's pools, per day |
 | [ostium-markets-arbitrum](ostium-markets-arbitrum) | Arbitrum | Pull every Ostium position and group it by market |
 | [polymarket-election-day](polymarket-election-day) | Polygon | Get Polymarket trading volume by hour on US election day |
