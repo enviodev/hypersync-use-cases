@@ -20,6 +20,7 @@ Scripts for DEXs, perps and prediction markets. Pull every swap, pool and positi
 | [ostium-markets-arbitrum](ostium-markets-arbitrum) | Arbitrum | Pull every Ostium position and group it by market |
 | [polymarket-election-day](polymarket-election-day) | Polygon | Get Polymarket trading volume by hour on US election day |
 | [polymarket-election-night](polymarket-election-night) | Polygon | Get Polymarket trading volume hour by hour on US election night |
+| [polymarket-markets-settled-2026](polymarket-markets-settled-2026) | Polygon | Count every Polymarket market settled on Polygon, month by month and by oracle |
 
 ### Also on Solana
 
