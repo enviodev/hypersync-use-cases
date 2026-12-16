@@ -4,6 +4,7 @@ Scripts for chain-wide activity. Count transactions, active addresses, fees, Saf
 
 | Example | Chain | How to |
 | --- | --- | --- |
+| [chainlink-eth-usd-updates](chainlink-eth-usd-updates) | Ethereum | Pull every ETH/USD price Chainlink has written on Ethereum, phase by phase across every aggregator behind the proxy |
 | [cryptokitties-births-by-day](cryptokitties-births-by-day) | Ethereum | Count every CryptoKitty birth by day and find the share of Ethereum that went to Kitties on any day |
 | [cryptopunks-never-moved](cryptopunks-never-moved) | Ethereum | Find every CryptoPunk that has never moved from the wallet it was first assigned to |
 | [mooncat-rescues-ethereum](mooncat-rescues-ethereum) | Ethereum | Pull every MoonCat rescue and count rescues and wallets day by day |
