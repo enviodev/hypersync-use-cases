@@ -4,6 +4,7 @@ Scripts for chain-wide activity. Count transactions, active addresses, fees, Saf
 
 | Example | Chain | How to |
 | --- | --- | --- |
+| [cryptokitties-births-by-day](cryptokitties-births-by-day) | Ethereum | Count every CryptoKitty birth by day and find the share of Ethereum that went to Kitties on any day |
 | [cryptopunks-never-moved](cryptopunks-never-moved) | Ethereum | Find every CryptoPunk that has never moved from the wallet it was first assigned to |
 | [mooncat-rescues-ethereum](mooncat-rescues-ethereum) | Ethereum | Pull every MoonCat rescue and count rescues and wallets day by day |
 | [same-transaction-every-chain](same-transaction-every-chain) | EVM chains | Find every chain where the same keyless deployment transaction has landed |

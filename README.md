@@ -110,6 +110,7 @@ Every folder has its own README with what we found, what the script pulls, how t
 
 | Example | Chain | How to |
 | --- | --- | --- |
+| [cryptokitties-births-by-day](chain-activity/cryptokitties-births-by-day) | Ethereum | Count every CryptoKitty birth by day and find the share of Ethereum that went to Kitties on any day |
 | [cryptopunks-never-moved](chain-activity/cryptopunks-never-moved) | Ethereum | Find every CryptoPunk that has never moved from the wallet it was first assigned to |
 | [mooncat-rescues-ethereum](chain-activity/mooncat-rescues-ethereum) | Ethereum | Pull every MoonCat rescue and count rescues and wallets day by day |
 | [same-transaction-every-chain](chain-activity/same-transaction-every-chain) | EVM chains | Find every chain where the same keyless deployment transaction has landed |
