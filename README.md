@@ -111,6 +111,7 @@ Every folder has its own README with what we found, what the script pulls, how t
 | Example | Chain | How to |
 | --- | --- | --- |
 | [cryptopunks-never-moved](chain-activity/cryptopunks-never-moved) | Ethereum | Find every CryptoPunk that has never moved from the wallet it was first assigned to |
+| [mooncat-rescues-ethereum](chain-activity/mooncat-rescues-ethereum) | Ethereum | Pull every MoonCat rescue and count rescues and wallets day by day |
 | [base-smart-accounts-gas-covered](chain-activity/base-smart-accounts-gas-covered) | Base | Count ERC-4337 smart accounts and how many had gas covered by a paymaster |
 | [active-addresses-without-dusting](chain-activity/active-addresses-without-dusting) | EVM chains | Count daily active addresses with dusting filtered out |
 | [monad-biggest-apps](chain-activity/monad-biggest-apps) | Monad | Rank Monad apps by transactions over 30 days |
