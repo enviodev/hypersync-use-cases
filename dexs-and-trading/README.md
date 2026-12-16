@@ -4,6 +4,7 @@ Scripts for DEXs, perps and prediction markets. Pull every swap, pool and positi
 
 | Example | Chain | How to |
 | --- | --- | --- |
+| [uniswap-v1-in-2026](uniswap-v1-in-2026) | Ethereum | Count every Uniswap v1 swap in a window and the ETH left in every v1 pool |
 | [uniswap-robinhood-chain](uniswap-robinhood-chain) | Robinhood Chain | Pull every Uniswap v2, v3 and v4 swap on Robinhood Chain |
 | [uniswap-volatilepair-robinhood](uniswap-volatilepair-robinhood) | Robinhood Chain | Get swaps, volume and LP fees for one Uniswap pool |
 | [uniswap-v4-hooks-ethereum](uniswap-v4-hooks-ethereum) | Ethereum | Find every Uniswap v4 pool with a hook on Ethereum |
