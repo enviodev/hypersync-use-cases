@@ -111,6 +111,7 @@ Every folder has its own README with what we found, what the script pulls, how t
 
 | Example | Chain | How to |
 | --- | --- | --- |
+| [oldest-contracts-still-in-use](chain-activity/oldest-contracts-still-in-use) | Gnosis, any EVM chain | Find the oldest contracts on a chain that are still in use, and the DAI the xDai bridge moves |
 | [chainlink-eth-usd-updates](chain-activity/chainlink-eth-usd-updates) | Ethereum | Pull every ETH/USD price Chainlink has written on Ethereum, phase by phase across every aggregator behind the proxy |
 | [cryptokitties-births-by-day](chain-activity/cryptokitties-births-by-day) | Ethereum | Count every CryptoKitty birth by day and find the share of Ethereum that went to Kitties on any day |
 | [cryptopunks-never-moved](chain-activity/cryptopunks-never-moved) | Ethereum | Find every CryptoPunk that has never moved from the wallet it was first assigned to |
