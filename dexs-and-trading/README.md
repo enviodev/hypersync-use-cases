@@ -4,6 +4,7 @@ Scripts for DEXs, perps and prediction markets. Pull every swap, pool and positi
 
 | Example | Chain | How to |
 | --- | --- | --- |
+| [sushiswap-router-arbitrum-first-blocks](sushiswap-router-arbitrum-first-blocks) | Arbitrum | Count every swap a Uniswap-v2-style router makes from its pairs' Swap events, and the wallets behind them |
 | [uniswap-v1-in-2026](uniswap-v1-in-2026) | Ethereum | Count every Uniswap v1 swap in a window and the ETH left in every v1 pool |
 | [uniswap-robinhood-chain](uniswap-robinhood-chain) | Robinhood Chain | Pull every Uniswap v2, v3 and v4 swap on Robinhood Chain |
 | [uniswap-volatilepair-robinhood](uniswap-volatilepair-robinhood) | Robinhood Chain | Get swaps, volume and LP fees for one Uniswap pool |
